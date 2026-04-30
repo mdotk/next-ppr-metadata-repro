@@ -1,0 +1,21 @@
+{
+  "name": "next-ppr-metadata-repro",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "build": "next build",
+    "start": "next start --hostname 127.0.0.1 --port 3099",
+    "repro:check": "node repro-check.mjs"
+  },
+  "dependencies": {
+    "next": "16.2.3",
+    "react": "19.1.2",
+    "react-dom": "19.1.2"
+  },
+  "devDependencies": {
+    "typescript": "latest",
+    "@types/node": "latest",
+    "@types/react": "latest",
+    "@types/react-dom": "latest"
+  }
+}
